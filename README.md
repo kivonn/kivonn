@@ -50,7 +50,8 @@ I'm a software developer with a strong focus on Lua and Luau programming. I enjo
 
 ## Languages
 
-- Indonesian
+- :indonesia: Indonesian
+- :us: English
 
 ## GitHub Statistics
 
